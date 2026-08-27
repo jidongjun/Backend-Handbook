@@ -32,11 +32,11 @@
 | 🟨   | 007 | String Pool                   | ⭐⭐⭐ | 🔥🔥🔥 | 40m |
 | 🟨   | 008 | StringBuilder vs StringBuffer | ⭐⭐  | 🔥🔥   | 30m |
 | 🟨   | 009 | equals() & hashCode()         | ⭐⭐⭐ | 🔥🔥🔥 | 60m |
-| ⬜   | 010 | == vs equals()                | ⭐⭐  | 🔥🔥🔥 | 20m |
+| 🟨   | 010 | == vs equals()                | ⭐⭐  | 🔥🔥🔥 | 20m |
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
-|⬜|011|Immutable Object|⭐⭐|🔥🔥🔥|40m|
+|🟨|011|Immutable Object|⭐⭐|🔥🔥🔥|40m|
 |⬜|012|Wrapper Class|⭐⭐|🔥🔥|30m|
 |⬜|013|Auto Boxing & Unboxing|⭐⭐|🔥🔥|20m|
 |⬜|014|Enum|⭐⭐|🔥🔥|30m|
@@ -62,13 +62,13 @@
 
 | 상태  | 번호  | 주제                              | 난이도   | 출제     | 예상  |
 | --- | --- | ------------------------------- | ----- | ------ | --- |
-| ⬜   | 031 | HashMap                         | ⭐⭐⭐⭐  | 🔥🔥🔥 | 90m |
+|⭐⬜| 031 | HashMap                         | ⭐⭐⭐⭐  | 🔥🔥🔥 | 90m |
 | ⬜   | 032 | Hash Function                   | ⭐⭐⭐   | 🔥🔥   | 40m |
 | ⬜   | 033 | Hash Collision                  | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m |
 | ⬜   | 034 | HashMap Resize                  | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m |
 | ⬜   | 035 | Treeification (Red-Black Tree)  | ⭐⭐⭐⭐  | 🔥🔥   | 50m |
 | ⬜   | 036 | Hashtable vs HashMap            | ⭐⭐⭐   | 🔥🔥   | 40m |
-| ⬜   | 037 | ConcurrentHashMap               | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m |
+|⭐⬜| 037 | ConcurrentHashMap               | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m |
 | ⬜   | 038 | Iterator                        | ⭐⭐    | 🔥🔥   | 30m |
 | ⬜   | 039 | Fail-Fast vs Fail-Safe Iterator | ⭐⭐⭐⭐  | 🔥🔥🔥 | 50m |
 | ⬜   | 040 | Comparable vs Comparator        | ⭐⭐⭐   | 🔥🔥🔥 | 40m |
@@ -93,20 +93,20 @@
 |⬜|052|Thread Lifecycle|⭐⭐|🔥🔥|30m|
 |⬜|053|Thread Creation (extends vs Runnable)|⭐⭐|🔥🔥|30m|
 |⬜|054|Callable & Future|⭐⭐⭐|🔥🔥|40m|
-|⬜|055|Future vs CompletableFuture|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|055|Future vs CompletableFuture|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|056|Executor Framework|⭐⭐⭐|🔥🔥🔥|50m|
 |⬜|057|ExecutorService|⭐⭐⭐|🔥🔥|40m|
-|⬜|058|Thread Pool|⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|058|Thread Pool|⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|059|ForkJoinPool|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|060|Virtual Thread (Java 21)|⭐⭐⭐⭐|🔥🔥🔥|70m|
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
-|⬜|061|Race Condition|⭐⭐⭐|🔥🔥🔥|40m|
+|⭐⬜|061|Race Condition|⭐⭐⭐|🔥🔥🔥|40m|
 |⬜|062|Critical Section|⭐⭐⭐|🔥🔥|30m|
-|⬜|063|Thread Safety|⭐⭐⭐⭐|🔥🔥🔥|60m|
-|⬜|064|volatile|⭐⭐⭐⭐|🔥🔥🔥|60m|
-|⬜|065|synchronized|⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|063|Thread Safety|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|064|volatile|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|065|synchronized|⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|066|Monitor Lock|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|067|Intrinsic Lock|⭐⭐⭐|🔥🔥|40m|
 |⬜|068|ReentrantLock|⭐⭐⭐⭐|🔥🔥🔥|60m|
@@ -124,14 +124,14 @@
 |⬜|077|Semaphore|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|078|BlockingQueue|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|079|Producer Consumer Pattern|⭐⭐⭐|🔥🔥|40m|
-|⬜|080|Deadlock & Livelock|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|080|Deadlock & Livelock|⭐⭐⭐⭐|🔥🔥🔥|60m|
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
 |⬜|081|Spring Framework Architecture|⭐⭐|🔥🔥🔥|40m|
-|⬜|082|IoC (Inversion of Control)|⭐⭐⭐|🔥🔥🔥|40m|
-|⬜|083|DI (Dependency Injection)|⭐⭐⭐|🔥🔥🔥|50m|
-|⬜|084|Bean Lifecycle|⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|082|IoC (Inversion of Control)|⭐⭐⭐|🔥🔥🔥|40m|
+|⭐⬜|083|DI (Dependency Injection)|⭐⭐⭐|🔥🔥🔥|50m|
+|⭐⬜|084|Bean Lifecycle|⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|085|ApplicationContext vs BeanFactory|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|086|Component Scan|⭐⭐⭐|🔥🔥|40m|
 |⬜|087|Bean Scope|⭐⭐⭐|🔥🔥🔥|40m|
@@ -141,7 +141,7 @@
 
 | 상태  | 번호  | 주제                            | 난이도  | 출제     | 예상  |
 | --- | --- | ----------------------------- | ---- | ------ | --- |
-| ⬜   | 091 | Spring AOP                    | ⭐⭐⭐⭐ | 🔥🔥🔥 | 70m |
+|⭐⬜| 091 | Spring AOP                    | ⭐⭐⭐⭐ | 🔥🔥🔥 | 70m |
 | ⬜   | 092 | Proxy Pattern                 | ⭐⭐⭐⭐ | 🔥🔥🔥 | 60m |
 | ⬜   | 093 | JDK Dynamic Proxy             | ⭐⭐⭐⭐ | 🔥🔥🔥 | 60m |
 | ⬜   | 094 | CGLIB Proxy                   | ⭐⭐⭐⭐ | 🔥🔥🔥 | 60m |
@@ -156,9 +156,9 @@
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
 |⬜|101|Spring MVC Architecture|⭐⭐⭐|🔥🔥🔥|40m|
-|⬜|102|DispatcherServlet|⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|102|DispatcherServlet|⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|103|Front Controller Pattern|⭐⭐⭐|🔥🔥🔥|40m|
-|⬜|104|HTTP Request Lifecycle|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|104|HTTP Request Lifecycle|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|105|HandlerMapping|⭐⭐⭐⭐|🔥🔥🔥|50m|
 |⬜|106|HandlerAdapter|⭐⭐⭐⭐|🔥🔥🔥|50m|
 |⬜|107|Controller|⭐⭐|🔥🔥🔥|20m|
@@ -169,7 +169,7 @@
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
 |⬜|111|Model & ModelAndView|⭐⭐|🔥🔥|30m|
-|⬜|112|HttpMessageConverter|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|112|HttpMessageConverter|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|113|ViewResolver|⭐⭐⭐|🔥🔥|40m|
 |⬜|114|Content Negotiation|⭐⭐⭐|🔥🔥|40m|
 |⬜|115|Data Binding|⭐⭐⭐|🔥🔥🔥|40m|
@@ -181,10 +181,10 @@
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
-|⬜|121|Filter|⭐⭐⭐⭐|🔥🔥🔥|60m|
-|⬜|122|Interceptor|⭐⭐⭐⭐|🔥🔥🔥|60m|
-|⬜|123|Filter vs Interceptor|⭐⭐⭐⭐|🔥🔥🔥|70m|
-|⬜|124|Exception Handling|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|121|Filter|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|122|Interceptor|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|123|Filter vs Interceptor|⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|124|Exception Handling|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|125|@ControllerAdvice|⭐⭐⭐⭐|🔥🔥🔥|50m|
 |⬜|126|ResponseEntity|⭐⭐⭐|🔥🔥🔥|30m|
 |⬜|127|REST API Design|⭐⭐⭐⭐|🔥🔥🔥|70m|
@@ -196,7 +196,7 @@
 |---|---|---|---|---|---|
 |⬜|131|Spring Boot Architecture|⭐⭐⭐|🔥🔥🔥|40m|
 |⬜|132|SpringApplication|⭐⭐⭐|🔥🔥|30m|
-|⬜|133|Auto Configuration|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|133|Auto Configuration|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|134|Spring Boot Starter|⭐⭐⭐|🔥🔥🔥|40m|
 |⬜|135|Conditional Annotation|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|136|ConfigurationProperties|⭐⭐⭐|🔥🔥🔥|40m|
@@ -221,14 +221,14 @@
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
-|⬜|151|JPA Architecture|⭐⭐⭐|🔥🔥🔥|40m|
+|⭐⬜|151|JPA Architecture|⭐⭐⭐|🔥🔥🔥|40m|
 |⬜|152|ORM (Object Relational Mapping)|⭐⭐⭐|🔥🔥🔥|40m|
 |⬜|153|EntityManager|⭐⭐⭐|🔥🔥🔥|50m|
-|⬜|154|Persistence Context|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|154|Persistence Context|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|155|Entity Lifecycle|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|156|1st Level Cache|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|157|Write Behind|⭐⭐⭐⭐|🔥🔥|50m|
-|⬜|158|Dirty Checking|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|158|Dirty Checking|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|159|Flush|⭐⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|160|Detach · Clear · Close|⭐⭐⭐⭐|🔥🔥|50m|
 
@@ -250,8 +250,8 @@
 |⬜|171|Fetch Strategy|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|172|Lazy Loading|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|173|Eager Loading|⭐⭐⭐⭐|🔥🔥🔥|50m|
-|⬜|174|N+1 Problem|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
-|⬜|175|Fetch Join|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|174|N+1 Problem|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|175|Fetch Join|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|176|EntityGraph|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|177|JPQL|⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|178|Criteria API|⭐⭐⭐|🔥|40m|
@@ -260,27 +260,27 @@
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
-|⬜|181|Spring Transaction|⭐⭐⭐⭐|🔥🔥🔥|70m|
-|⬜|182|@Transactional|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
-|⬜|183|Propagation|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
-|⬜|184|Isolation Level|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|181|Spring Transaction|⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|182|@Transactional|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|183|Propagation|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|184|Isolation Level|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|185|Read Only Transaction|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|186|Optimistic Lock|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|187|Pessimistic Lock|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|188|Version Column|⭐⭐⭐|🔥🔥|40m|
-|⬜|189|OSIV(Open Session In View)|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
-|⬜|190|JPA Performance Tuning|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|189|OSIV(Open Session In View)|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|190|JPA Performance Tuning|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 
 | 상태  | 번호  | 주제                                  | 난이도   | 출제     | 예상  |
 | --- | --- | ----------------------------------- | ----- | ------ | --- |
 | ⬜   | 191 | Database Normalization              | ⭐⭐⭐   | 🔥🔥   | 40m |
-| ⬜   | 192 | Index                               | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 80m |
+|⭐⬜| 192 | Index                               | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 80m |
 | ⬜   | 193 | Clustered vs Non-Clustered Index    | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m |
-| ⬜   | 194 | Execution Plan (EXPLAIN)            | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m |
+|⭐⬜| 194 | Execution Plan (EXPLAIN)            | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m |
 | ⬜   | 195 | Query Optimizer                     | ⭐⭐⭐⭐  | 🔥🔥🔥 | 70m |
 | ⬜   | 196 | MVCC                                | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m |
 | ⬜   | 197 | Deadlock                            | ⭐⭐⭐⭐  | 🔥🔥🔥 | 70m |
-| ⬜   | 198 | Database Connection Pool (HikariCP) | ⭐⭐⭐⭐  | 🔥🔥🔥 | 70m |
+|⭐⬜| 198 | Database Connection Pool (HikariCP) | ⭐⭐⭐⭐  | 🔥🔥🔥 | 70m |
 | ⬜   | 199 | JDBC vs JPA                         | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m |
 | ⬜   | 200 | JPA & Database Interview Summary    | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m |
 # 05. JVM · Network · Operating System (201~250)
@@ -306,20 +306,20 @@
 |⬜|214|Minor GC vs Major GC vs Full GC|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|215|G1 GC|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|216|ZGC|⭐⭐⭐⭐⭐|🔥🔥|80m|
-|⬜|217|Java Memory Model (JMM)|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
-|⬜|218|Happens-Before|⭐⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|217|Java Memory Model (JMM)|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|218|Happens-Before|⭐⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|219|Escape Analysis|⭐⭐⭐⭐|🔥🔥|50m|
-|⬜|220|JVM Performance Tuning|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|220|JVM Performance Tuning|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
 |⬜|221|OSI 7 Layer|⭐⭐⭐|🔥🔥🔥|40m|
-|⬜|222|TCP vs UDP|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|222|TCP vs UDP|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|223|TCP 3-Way / 4-Way Handshake|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|224|HTTP Basics|⭐⭐⭐|🔥🔥🔥|40m|
 |⬜|225|HTTP Method|⭐⭐⭐|🔥🔥🔥|30m|
 |⬜|226|HTTP Status Code|⭐⭐⭐|🔥🔥🔥|30m|
-|⬜|227|HTTPS & TLS|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|227|HTTPS & TLS|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|228|HTTP/2 vs HTTP/3|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|229|REST API Principles|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|230|GraphQL vs REST|⭐⭐⭐⭐|🔥🔥|50m|
@@ -327,12 +327,12 @@
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
 |⬜|231|Cookie vs Session|⭐⭐⭐|🔥🔥🔥|40m|
-|⬜|232|JWT Authentication|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|232|JWT Authentication|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|233|OAuth 2.0|⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|234|WebSocket|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|235|Server-Sent Events (SSE)|⭐⭐⭐|🔥🔥|40m|
 |⬜|236|DNS Resolution Process|⭐⭐⭐⭐|🔥🔥🔥|60m|
-|⬜|237|Load Balancer (L4 vs L7)|⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|237|Load Balancer (L4 vs L7)|⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|238|Reverse Proxy (Nginx)|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|239|CDN|⭐⭐⭐|🔥🔥|40m|
 |⬜|240|Network Performance Tuning|⭐⭐⭐⭐|🔥🔥|60m|
@@ -353,24 +353,24 @@
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
-|⬜|251|System Design Fundamentals|⭐⭐⭐|🔥🔥🔥|40m|
-|⬜|252|Scalability|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|251|System Design Fundamentals|⭐⭐⭐|🔥🔥🔥|40m|
+|⭐⬜|252|Scalability|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|253|Availability vs Reliability|⭐⭐⭐⭐|🔥🔥|40m|
-|⬜|254|CAP Theorem|⭐⭐⭐⭐⭐|🔥🔥🔥|70m|
+|⭐⬜|254|CAP Theorem|⭐⭐⭐⭐⭐|🔥🔥🔥|70m|
 |⬜|255|Consistency Models|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|256|Replication|⭐⭐⭐⭐|🔥🔥🔥|60m|
-|⬜|257|Sharding|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|257|Sharding|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|258|Partitioning Strategy|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|259|Consistent Hashing|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|260|Distributed Lock|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
-|⬜|261|Caching Strategy|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|261|Caching Strategy|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|262|Cache Aside Pattern|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|263|Write Through / Write Back|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|264|Cache Eviction|⭐⭐⭐⭐|🔥🔥|50m|
-|⬜|265|Cache Stampede|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|265|Cache Stampede|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|266|Redis Architecture|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|267|Redis Data Structure|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|268|Redis Persistence (RDB/AOF)|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
@@ -384,18 +384,18 @@
 |⬜|273|Rate Limiter|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|274|Bloom Filter|⭐⭐⭐⭐⭐|🔥🔥|70m|
 |⬜|275|Message Queue Basics|⭐⭐⭐|🔥🔥🔥|40m|
-|⬜|276|Kafka Architecture|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|276|Kafka Architecture|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|277|Topic / Partition|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|278|Producer|⭐⭐⭐⭐|🔥🔥🔥|60m|
-|⬜|279|Consumer Group|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|279|Consumer Group|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
 |⬜|280|Offset Management|⭐⭐⭐⭐|🔥🔥🔥|60m|
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
 |⬜|281|Kafka Rebalancing|⭐⭐⭐⭐|🔥🔥|60m|
-|⬜|282|Exactly Once Semantics|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
-|⬜|283|Idempotency|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
-|⬜|284|Outbox Pattern|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|282|Exactly Once Semantics|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|283|Idempotency|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|284|Outbox Pattern|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|285|CDC (Change Data Capture)|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|286|Debezium|⭐⭐⭐⭐|🔥🔥|60m|
 |⬜|287|Saga Pattern|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
@@ -407,12 +407,12 @@
 | --- | --- | ------------------------------- | ----- | ------ | --- |
 | ⬜   | 291 | API Gateway                     | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m |
 | ⬜   | 292 | Service Discovery               | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m |
-| ⬜   | 293 | Circuit Breaker                 | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 80m |
+|⭐⬜| 293 | Circuit Breaker                 | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 80m |
 | ⬜   | 294 | Bulkhead Pattern                | ⭐⭐⭐⭐  | 🔥🔥   | 60m |
 | ⬜   | 295 | Retry Pattern                   | ⭐⭐⭐⭐  | 🔥🔥🔥 | 50m |
 | ⬜   | 296 | Timeout Strategy                | ⭐⭐⭐⭐  | 🔥🔥🔥 | 50m |
 | ⬜   | 297 | Backpressure                    | ⭐⭐⭐⭐⭐ | 🔥🔥   | 70m |
-| ⬜   | 298 | Observability                   | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 70m |
+|⭐⬜| 298 | Observability                   | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 70m |
 | ⬜   | 299 | OpenTelemetry                   | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 80m |
 | ⬜   | 300 | System Design Interview Summary | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m |
 # 07. DevOps · Architecture · Testing · Career (301~350)
@@ -445,10 +445,10 @@
 
 |상태|번호|주제|난이도|출제|예상|
 |---|---|---|---|---|---|
-|⬜|321|Domain Driven Design (DDD)|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|321|Domain Driven Design (DDD)|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|322|Bounded Context|⭐⭐⭐⭐|🔥🔥🔥|60m|
-|⬜|323|Aggregate|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
-|⬜|324|Hexagonal Architecture|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
+|⭐⬜|323|Aggregate|⭐⭐⭐⭐⭐|🔥🔥🔥|80m|
+|⭐⬜|324|Hexagonal Architecture|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|325|Clean Architecture|⭐⭐⭐⭐⭐|🔥🔥🔥|90m|
 |⬜|326|Layered Architecture|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|327|Modular Monolith|⭐⭐⭐⭐|🔥🔥🔥|60m|
@@ -464,18 +464,18 @@
 |⬜|334|Integration Test|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|335|Contract Test|⭐⭐⭐⭐|🔥🔥|50m|
 |⬜|336|Performance Test (JMeter/k6)|⭐⭐⭐⭐|🔥🔥|60m|
-|⬜|337|TDD|⭐⭐⭐⭐|🔥🔥🔥|60m|
+|⭐⬜|337|TDD|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|338|BDD|⭐⭐⭐|🔥🔥|40m|
-|⬜|339|Code Review Best Practices|⭐⭐⭐|🔥🔥🔥|40m|
+|⭐⬜|339|Code Review Best Practices|⭐⭐⭐|🔥🔥🔥|40m|
 |⬜|340|Technical Debt|⭐⭐⭐⭐|🔥🔥🔥|60m|
 
 | 상태  | 번호  | 주제                               | 난이도   | 출제     | 예상   |
 | --- | --- | -------------------------------- | ----- | ------ | ---- |
 | ⬜   | 341 | Project Architecture Review      | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
-| ⬜   | 342 | Troubleshooting Case Study       | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
-| ⬜   | 343 | Performance Tuning Case Study    | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
-| ⬜   | 344 | Database Optimization Case Study | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
-| ⬜   | 345 | Concurrency Issue Case Study     | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
+|⭐⬜| 342 | Troubleshooting Case Study       | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
+|⭐⬜| 343 | Performance Tuning Case Study    | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
+|⭐⬜| 344 | Database Optimization Case Study | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
+|⭐⬜| 345 | Concurrency Issue Case Study     | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
 | ⬜   | 346 | System Design Interview Practice | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m  |
 | ⬜   | 347 | Behavioral Interview (STAR)      | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m  |
 | ⬜   | 348 | Technical Leadership             | ⭐⭐⭐⭐  | 🔥🔥   | 60m  |
@@ -614,6 +614,9 @@
 |⬜|448|Parallel Algorithm Trade-offs|⭐⭐⭐⭐⭐|🔥🔥|80m|
 |⬜|449|Coding Interview Testing Strategy|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|450|Backend Coding Interview Comprehensive Review|⭐⭐⭐⭐⭐|🔥🔥🔥|120m|
+
+
+
 
 
 

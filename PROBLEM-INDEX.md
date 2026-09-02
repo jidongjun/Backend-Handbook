@@ -62,7 +62,7 @@
 
 | 상태  | 번호  | 주제                              | 난이도   | 출제     | 예상  |
 | --- | --- | ------------------------------- | ----- | ------ | --- |
-|⭐⬜| 031 | HashMap                         | ⭐⭐⭐⭐  | 🔥🔥🔥 | 90m |
+|⭐🟨| 031 | HashMap                         | ⭐⭐⭐⭐  | 🔥🔥🔥 | 90m |
 | ⬜   | 032 | Hash Function                   | ⭐⭐⭐   | 🔥🔥   | 40m |
 | ⬜   | 033 | Hash Collision                  | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m |
 | ⬜   | 034 | HashMap Resize                  | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m |
@@ -614,6 +614,7 @@
 |⬜|448|Parallel Algorithm Trade-offs|⭐⭐⭐⭐⭐|🔥🔥|80m|
 |⬜|449|Coding Interview Testing Strategy|⭐⭐⭐⭐|🔥🔥🔥|60m|
 |⬜|450|Backend Coding Interview Comprehensive Review|⭐⭐⭐⭐⭐|🔥🔥🔥|120m|
+
 
 
 

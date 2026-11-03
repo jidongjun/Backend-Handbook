@@ -60,6 +60,17 @@ S에서 설명이 막히면 관련 A 항목을 바로 보충합니다. 코테는
 **권장 학습 운영:** 공부하는 날마다 코테 1문제에 40~60분을 배정하고, 나머지 시간에는 S 주제 한 묶음과 실무 사례를 연결합니다. 풀이 후에는 선택한 자료구조, 시간복잡도, 실패한 접근, 경계값을 말로 설명합니다. 주 1회는 새 진도 대신 설명이 막힌 항목을 복습합니다.
 
 ---
+## 실전 꼬리 질문 문제집
+
+기존 번호별 장과 함께 사용하는 연습 자료입니다. 짧은 기본 질문에서 동작 이유·흔한 오해·선택 기준으로 이어지며, 답변은 접어서 먼저 말해볼 수 있습니다. JVM편의 추가 지식이 필요한 문항은 선택 심화로 표시했습니다. 문제집 안의 식별자는 기존 001~450번과 별개이며 아래 자료 수정으로 개별 번호의 작성 상태는 변경하지 않습니다.
+
+| 문제집 | 범위 | 문항 수 | 작성 상태 |
+|---|---|---:|---|
+| [[01-Java-Core/Java-Deep-Dive-Interview|Java 기본·동시성 꼬리 질문 면접]] | B01~B08, 8세트 | 32 | 🟨 초안 |
+| [[06-JVM/JVM-Production-Interview|JVM·운영 꼬리 질문 면접]] | A01~A08, 8세트 | 32 | 🟨 초안 |
+
+---
+
 # Backend Interview Bible
 
 > Java Backend Interview Handbook
@@ -130,7 +141,7 @@ S에서 설명이 막히면 관련 A 항목을 바로 보충합니다. 코테는
 | ⬜   | 034 | HashMap Resize                  | ⭐⭐⭐⭐  | 🔥🔥🔥 | 60m | A |
 | ⬜   | 035 | Treeification (Red-Black Tree)  | ⭐⭐⭐⭐  | 🔥🔥   | 50m | C |
 | ⬜   | 036 | Hashtable vs HashMap            | ⭐⭐⭐   | 🔥🔥   | 40m | B |
-|⭐⬜| 037 | ConcurrentHashMap               | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m | A |
+|⭐🟨| 037 | ConcurrentHashMap               | ⭐⭐⭐⭐⭐ | 🔥🔥🔥 | 90m | A |
 | ⬜   | 038 | Iterator                        | ⭐⭐    | 🔥🔥   | 30m | B |
 | ⬜   | 039 | Fail-Fast vs Fail-Safe Iterator | ⭐⭐⭐⭐  | 🔥🔥🔥 | 50m | B |
 | ⬜   | 040 | Comparable vs Comparator        | ⭐⭐⭐   | 🔥🔥🔥 | 40m | A |
@@ -158,17 +169,17 @@ S에서 설명이 막히면 관련 A 항목을 바로 보충합니다. 코테는
 |⭐⬜|055|Future vs CompletableFuture|⭐⭐⭐⭐|🔥🔥🔥|60m| A |
 |⬜|056|Executor Framework|⭐⭐⭐|🔥🔥🔥|50m| A |
 |⬜|057|ExecutorService|⭐⭐⭐|🔥🔥|40m| B |
-|⭐⬜|058|Thread Pool|⭐⭐⭐⭐|🔥🔥🔥|70m| S |
+|⭐🟨|058|Thread Pool|⭐⭐⭐⭐|🔥🔥🔥|70m| S |
 |⬜|059|ForkJoinPool|⭐⭐⭐⭐|🔥🔥|50m| C |
 |⬜|060|Virtual Thread (Java 21)|⭐⭐⭐⭐|🔥🔥🔥|70m| B |
 
 |상태|번호|주제|난이도|출제|예상| 🎯 학습 우선순위 |
 |---|---|---|---|---|---| --- |
-|⭐⬜|061|Race Condition|⭐⭐⭐|🔥🔥🔥|40m| S |
+|⭐🟨|061|Race Condition|⭐⭐⭐|🔥🔥🔥|40m| S |
 |⬜|062|Critical Section|⭐⭐⭐|🔥🔥|30m| B |
-|⭐⬜|063|Thread Safety|⭐⭐⭐⭐|🔥🔥🔥|60m| S |
+|⭐🟨|063|Thread Safety|⭐⭐⭐⭐|🔥🔥🔥|60m| S |
 |⭐⬜|064|volatile|⭐⭐⭐⭐|🔥🔥🔥|60m| A |
-|⭐⬜|065|synchronized|⭐⭐⭐⭐|🔥🔥🔥|70m| S |
+|⭐🟨|065|synchronized|⭐⭐⭐⭐|🔥🔥🔥|70m| S |
 |⬜|066|Monitor Lock|⭐⭐⭐⭐|🔥🔥|50m| B |
 |⬜|067|Intrinsic Lock|⭐⭐⭐|🔥🔥|40m| B |
 |⬜|068|ReentrantLock|⭐⭐⭐⭐|🔥🔥🔥|60m| B |
@@ -191,9 +202,9 @@ S에서 설명이 막히면 관련 A 항목을 바로 보충합니다. 코테는
 |상태|번호|주제|난이도|출제|예상| 🎯 학습 우선순위 |
 |---|---|---|---|---|---| --- |
 |⬜|081|Spring Framework Architecture|⭐⭐|🔥🔥🔥|40m| B |
-|⭐⬜|082|IoC (Inversion of Control)|⭐⭐⭐|🔥🔥🔥|40m| S |
-|⭐⬜|083|DI (Dependency Injection)|⭐⭐⭐|🔥🔥🔥|50m| S |
-|⭐⬜|084|Bean Lifecycle|⭐⭐⭐⭐|🔥🔥🔥|70m| S |
+|⭐🟨|082|IoC (Inversion of Control)|⭐⭐⭐|🔥🔥🔥|40m| S |
+|⭐🟨|083|DI (Dependency Injection)|⭐⭐⭐|🔥🔥🔥|50m| S |
+|⭐🟨|084|Bean Lifecycle|⭐⭐⭐⭐|🔥🔥🔥|70m| S |
 |⬜|085|ApplicationContext vs BeanFactory|⭐⭐⭐⭐|🔥🔥🔥|60m| B |
 |⬜|086|Component Scan|⭐⭐⭐|🔥🔥|40m| B |
 |⬜|087|Bean Scope|⭐⭐⭐|🔥🔥🔥|40m| A |
@@ -203,7 +214,7 @@ S에서 설명이 막히면 관련 A 항목을 바로 보충합니다. 코테는
 
 | 상태  | 번호  | 주제                            | 난이도  | 출제     | 예상  | 🎯 학습 우선순위 |
 | --- | --- | ----------------------------- | ---- | ------ | --- | --- |
-|⭐⬜| 091 | Spring AOP                    | ⭐⭐⭐⭐ | 🔥🔥🔥 | 70m | S |
+|⭐🟨| 091 | Spring AOP                    | ⭐⭐⭐⭐ | 🔥🔥🔥 | 70m | S |
 | ⬜   | 092 | Proxy Pattern                 | ⭐⭐⭐⭐ | 🔥🔥🔥 | 60m | A |
 | ⬜   | 093 | JDK Dynamic Proxy             | ⭐⭐⭐⭐ | 🔥🔥🔥 | 60m | A |
 | ⬜   | 094 | CGLIB Proxy                   | ⭐⭐⭐⭐ | 🔥🔥🔥 | 60m | A |

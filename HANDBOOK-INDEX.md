@@ -38,11 +38,20 @@
 - [[01-Java-Core/010-equals-vs-double-equals|== vs equals()]] — 참조 동일성과 논리적 동등성 비교 기준
 - [[01-Java-Core/011-Immutable-Object|Immutable Object]] — 불변 객체 설계, 방어적 복사와 동시성 공유 안정성
 - [[01-Java-Core/031-HashMap|HashMap]] — 해시 기반 Map 구조, 충돌 처리, resize와 운영 성능 이슈
+- [[01-Java-Core/037-ConcurrentHashMap|ConcurrentHashMap]] — 한 Key의 원자 연산, 가변 Value와 동시 갱신의 보장 범위
 - [[01-Java-Core/051-Process-vs-Thread|Process vs Thread]] — JVM 프로세스와 스레드 실행 단위, 운영 진단 관점
+- [[01-Java-Core/058-Thread-Pool|Thread Pool]] — worker와 큐 제한, 거절 정책, 풀 고갈과 운영 진단
+- [[01-Java-Core/061-Race-Condition|Race Condition]] — 경쟁 순서 재현, 갱신 유실과 업무 원자성 경계
+- [[01-Java-Core/063-Thread-Safety|Thread Safety]] — 불변 조건, 안전한 공개와 공유 상태 설계
+- [[01-Java-Core/065-synchronized|synchronized]] — 모니터 상호 배제, 가시성, 락 경합과 운영 진단
+- [[01-Java-Core/Java-Deep-Dive-Interview|Java 기본·동시성 꼬리 질문 면접]] — 기본 개념에서 이어지는 8세트·32문항, 짧은 답변과 자연스러운 꼬리 질문
 
 ## 02 Spring
 
-*No chapters created yet.*
+- [[02-Spring/082-IoC|IoC (Inversion of Control)]] — 컨테이너의 생성·조립 책임, Bean 정의와 관리 범위
+- [[02-Spring/083-Dependency-Injection|DI (Dependency Injection)]] — 생성자 주입, 구현 선택과 테스트 대역·순환 의존성
+- [[02-Spring/084-Bean-Lifecycle|Bean Lifecycle]] — 주입·초기화·후처리·종료 순서와 프록시 적용 시점
+- [[02-Spring/091-Spring-AOP|Spring AOP]] — 프록시·Advice·Pointcut, 자기 호출과 Boot 설정의 경계
 
 ## 03 Database
 
@@ -58,7 +67,7 @@
 
 ## 06 JVM
 
-*No chapters created yet.*
+- [[06-JVM/JVM-Production-Interview|JVM·운영 꼬리 질문 면접]] — GC·OOM·JIT·진단 도구 8세트·32문항, TLAB·클래스 로딩은 선택 심화
 
 ## 07 Network
 
@@ -82,6 +91,17 @@
 
 ## Recently Added
 
+- [[02-Spring/082-IoC|IoC (Inversion of Control)]] — 컨테이너의 생성·조립 책임, Bean 정의와 관리 범위
+- [[02-Spring/083-Dependency-Injection|DI (Dependency Injection)]] — 생성자 주입, 구현 선택과 테스트 대역·순환 의존성
+- [[02-Spring/084-Bean-Lifecycle|Bean Lifecycle]] — 주입·초기화·후처리·종료 순서와 프록시 적용 시점
+- [[02-Spring/091-Spring-AOP|Spring AOP]] — 프록시·Advice·Pointcut, 자기 호출과 Boot 설정의 경계
+- [[01-Java-Core/Java-Deep-Dive-Interview|Java 기본·동시성 꼬리 질문 면접]] — 기본 개념에서 이어지는 8세트·32문항, 짧은 답변과 자연스러운 꼬리 질문
+- [[06-JVM/JVM-Production-Interview|JVM·운영 꼬리 질문 면접]] — GC·OOM·JIT·진단 도구 8세트·32문항, TLAB·클래스 로딩은 선택 심화
+- [[01-Java-Core/037-ConcurrentHashMap|ConcurrentHashMap]] — 한 Key의 원자 연산, 가변 Value와 동시 갱신의 보장 범위
+- [[01-Java-Core/061-Race-Condition|Race Condition]] — 경쟁 순서 재현, 갱신 유실과 업무 원자성 경계
+- [[01-Java-Core/063-Thread-Safety|Thread Safety]] — 불변 조건, 안전한 공개와 공유 상태 설계
+- [[01-Java-Core/065-synchronized|synchronized]] — 모니터 상호 배제, 가시성, 락 경합과 운영 진단
+- [[01-Java-Core/058-Thread-Pool|Thread Pool]] — worker와 큐 제한, 거절 정책, 풀 고갈과 운영 진단
 - [[01-Java-Core/031-HashMap|HashMap]] — 해시 기반 Map 구조, 충돌 처리, resize와 운영 성능 이슈
 - [[01-Java-Core/011-Immutable-Object|Immutable Object]] — 불변 객체 설계, 방어적 복사와 동시성 공유 안정성
 - [[01-Java-Core/010-equals-vs-double-equals|== vs equals()]] — 참조 동일성과 논리적 동등성 비교 기준

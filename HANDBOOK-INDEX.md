@@ -52,10 +52,16 @@
 - [[02-Spring/083-Dependency-Injection|DI (Dependency Injection)]] — 생성자 주입, 구현 선택과 테스트 대역·순환 의존성
 - [[02-Spring/084-Bean-Lifecycle|Bean Lifecycle]] — 주입·초기화·후처리·종료 순서와 프록시 적용 시점
 - [[02-Spring/091-Spring-AOP|Spring AOP]] — 프록시·Advice·Pointcut, 자기 호출과 Boot 설정의 경계
+- [[02-Spring/181-Spring-Transaction|Spring Transaction]] — 업무 경계와 자원 참여, 실제 DB 커밋·롤백
+- [[02-Spring/182-Transactional|@Transactional]] — 프록시 적용, 예외별 롤백과 자기 호출
+- [[02-Spring/183-Transaction-Propagation|Propagation]] — REQUIRED·REQUIRES_NEW·NESTED와 최종 커밋 결과
+- [[02-Spring/185-Read-Only-Transaction|Read Only Transaction]] — 읽기 전용 힌트, 참여 규칙과 ORM·라우팅의 경계
 
 ## 03 Database
 
-*No chapters created yet.*
+- [[03-Database/184-Isolation-Level|Isolation Level]] — 관찰 이상과 DB별 보장, 두 연결의 조회 비교
+- [[03-Database/186-Optimistic-Lock|Optimistic Lock]] — 원자적 버전 검사, 충돌 탐지와 최신 상태 재시도
+- [[03-Database/187-Pessimistic-Lock|Pessimistic Lock]] — 선점 락의 트랜잭션 범위, 대기·타임아웃·교착 비용
 
 ## 04 Data Structure
 
@@ -91,6 +97,13 @@
 
 ## Recently Added
 
+- [[02-Spring/181-Spring-Transaction|Spring Transaction]] — 업무 경계와 자원 참여, 실제 DB 커밋·롤백
+- [[02-Spring/182-Transactional|@Transactional]] — 프록시 적용, 예외별 롤백과 자기 호출
+- [[02-Spring/183-Transaction-Propagation|Propagation]] — REQUIRED·REQUIRES_NEW·NESTED와 최종 커밋 결과
+- [[03-Database/184-Isolation-Level|Isolation Level]] — 관찰 이상과 DB별 보장, 두 연결의 조회 비교
+- [[02-Spring/185-Read-Only-Transaction|Read Only Transaction]] — 읽기 전용 힌트, 참여 규칙과 ORM·라우팅의 경계
+- [[03-Database/186-Optimistic-Lock|Optimistic Lock]] — 원자적 버전 검사, 충돌 탐지와 최신 상태 재시도
+- [[03-Database/187-Pessimistic-Lock|Pessimistic Lock]] — 선점 락의 트랜잭션 범위, 대기·타임아웃·교착 비용
 - [[02-Spring/082-IoC|IoC (Inversion of Control)]] — 컨테이너의 생성·조립 책임, Bean 정의와 관리 범위
 - [[02-Spring/083-Dependency-Injection|DI (Dependency Injection)]] — 생성자 주입, 구현 선택과 테스트 대역·순환 의존성
 - [[02-Spring/084-Bean-Lifecycle|Bean Lifecycle]] — 주입·초기화·후처리·종료 순서와 프록시 적용 시점

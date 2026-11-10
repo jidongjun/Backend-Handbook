@@ -333,13 +333,13 @@ S에서 설명이 막히면 관련 A 항목을 바로 보충합니다. 코테는
 
 |상태|번호|주제|난이도|출제|예상| 🎯 학습 우선순위 |
 |---|---|---|---|---|---| --- |
-|⭐⬜|181|Spring Transaction|⭐⭐⭐⭐|🔥🔥🔥|70m| S |
-|⭐⬜|182|@Transactional|⭐⭐⭐⭐⭐|🔥🔥🔥|90m| S |
-|⭐⬜|183|Propagation|⭐⭐⭐⭐⭐|🔥🔥🔥|90m| S |
-|⭐⬜|184|Isolation Level|⭐⭐⭐⭐⭐|🔥🔥🔥|90m| S |
-|⬜|185|Read Only Transaction|⭐⭐⭐⭐|🔥🔥|50m| A |
-|⬜|186|Optimistic Lock|⭐⭐⭐⭐|🔥🔥🔥|60m| A |
-|⬜|187|Pessimistic Lock|⭐⭐⭐⭐|🔥🔥🔥|60m| A |
+|⭐🟨|181|Spring Transaction|⭐⭐⭐⭐|🔥🔥🔥|70m| S |
+|⭐🟨|182|@Transactional|⭐⭐⭐⭐⭐|🔥🔥🔥|90m| S |
+|⭐🟨|183|Propagation|⭐⭐⭐⭐⭐|🔥🔥🔥|90m| S |
+|⭐🟨|184|Isolation Level|⭐⭐⭐⭐⭐|🔥🔥🔥|90m| S |
+|🟨|185|Read Only Transaction|⭐⭐⭐⭐|🔥🔥|50m| A |
+|🟨|186|Optimistic Lock|⭐⭐⭐⭐|🔥🔥🔥|60m| A |
+|🟨|187|Pessimistic Lock|⭐⭐⭐⭐|🔥🔥🔥|60m| A |
 |⬜|188|Version Column|⭐⭐⭐|🔥🔥|40m| B |
 |⭐⬜|189|OSIV(Open Session In View)|⭐⭐⭐⭐⭐|🔥🔥🔥|80m| B |
 |⭐⬜|190|JPA Performance Tuning|⭐⭐⭐⭐⭐|🔥🔥🔥|90m| A |

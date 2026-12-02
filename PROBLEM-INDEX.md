@@ -155,8 +155,8 @@ S에서 설명이 막히면 관련 A 항목을 바로 보충합니다. 코테는
 |⬜|045|Lambda Expression|⭐⭐⭐|🔥🔥🔥|50m| B |
 |⬜|046|Functional Interface|⭐⭐⭐|🔥🔥🔥|40m| B |
 |⬜|047|Method Reference|⭐⭐|🔥🔥|20m| B |
-|⬜|048|Stream API|⭐⭐⭐⭐|🔥🔥🔥|90m| A |
-|⬜|049|Optional|⭐⭐⭐|🔥🔥🔥|40m| A |
+|🟨|048|Stream API|⭐⭐⭐⭐|🔥🔥🔥|90m| A |
+|🟨|049|Optional|⭐⭐⭐|🔥🔥🔥|40m| A |
 |⬜|050|Serialization & Serializable|⭐⭐⭐|🔥🔥|40m| C |
 # 02. Concurrency & Spring Core (051~100)
 

@@ -39,6 +39,8 @@
 - [[01-Java-Core/011-Immutable-Object|Immutable Object]] — 불변 객체 설계, 방어적 복사와 동시성 공유 안정성
 - [[01-Java-Core/031-HashMap|HashMap]] — 해시 기반 Map 구조, 충돌 처리, resize와 운영 성능 이슈
 - [[01-Java-Core/037-ConcurrentHashMap|ConcurrentHashMap]] — 한 Key의 원자 연산, 가변 Value와 동시 갱신의 보장 범위
+- [[01-Java-Core/048-Stream-API|Stream API]] — 지연 파이프라인, Collectors 그룹화·집계·분할과 중복·병렬 처리의 경계
+- [[01-Java-Core/049-Optional|Optional]] — 결과 부재 계약, 기본값 평가·map·flatMap과 예외·반환 타입의 경계
 - [[01-Java-Core/051-Process-vs-Thread|Process vs Thread]] — JVM 프로세스와 스레드 실행 단위, 운영 진단 관점
 - [[01-Java-Core/058-Thread-Pool|Thread Pool]] — worker와 큐 제한, 거절 정책, 풀 고갈과 운영 진단
 - [[01-Java-Core/061-Race-Condition|Race Condition]] — 경쟁 순서 재현, 갱신 유실과 업무 원자성 경계
@@ -97,6 +99,8 @@
 
 ## Recently Added
 
+- [[01-Java-Core/049-Optional|Optional]] — 결과 부재 계약, 기본값 평가·map·flatMap과 예외·반환 타입의 경계
+- [[01-Java-Core/048-Stream-API|Stream API]] — 지연 파이프라인, Collectors 그룹화·집계·분할과 중복·병렬 처리의 경계
 - [[02-Spring/181-Spring-Transaction|Spring Transaction]] — 업무 경계와 자원 참여, 실제 DB 커밋·롤백
 - [[02-Spring/182-Transactional|@Transactional]] — 프록시 적용, 예외별 롤백과 자기 호출
 - [[02-Spring/183-Transaction-Propagation|Propagation]] — REQUIRED·REQUIRES_NEW·NESTED와 최종 커밋 결과
